@@ -1,0 +1,327 @@
+ID,Age_published,Age_generated,Age_diff,Sex_published,Sex_generated,Sex_diff,Year_published,Year_generated,Year_diff,Major_published,Major_generated,Major_diff,Province_published,Province_generated,Province_diff,Origin_published,Origin_generated,Origin_diff,Pref_Outdoor_published,Pref_Outdoor_generated,Pref_Outdoor_diff
+1,20,20.00422438887722,-4.22e-03,Female,Female,,3,3,0,Natural Sciences,Natural Sciences,,Sichuan,Sichuan,,Urban,Urban,,3,3,0
+2,19.92,19.92391948836394,-3.92e-03,Male,Male,,1,1,0,Humanities,Humanities,,Shandong,Shandong,,Urban,Urban,,4,4,0
+3,21.48,21.484232178163502,-4.23e-03,Female,Female,,3,3,0,Social Sciences,Social Sciences,,Beijing,Beijing,,Rural,Rural,,3,3,0
+4,19.54,19.540535960903554,-5.36e-04,Female,Female,,1,1,0,Humanities,Humanities,,Shandong,Shandong,,Urban,Urban,,2,2,0
+5,19.16,19.16190770417816,-1.91e-03,Male,Male,,3,3,0,Humanities,Humanities,,Shandong,Shandong,,Urban,Urban,,3,3,0
+6,19.61,19.60887642287066,1.12e-03,Male,Male,,2,2,0,Natural Sciences,Natural Sciences,,Shandong,Shandong,,Urban,Urban,,4,4,0
+7,19.35,19.349460252669477,5.40e-04,Male,Male,,2,2,0,Social Sciences,Social Sciences,,Guangdong,Guangdong,,Urban,Urban,,3,3,0
+8,19.72,19.72099566491783,-9.96e-04,Female,Female,,1,1,0,Natural Sciences,Natural Sciences,,Shandong,Shandong,,Urban,Urban,,3,3,0
+9,20.03,20.027908907521883,2.09e-03,Female,Female,,2,2,0,Engineering,Engineering,,Sichuan,Sichuan,,Urban,Urban,,4,4,0
+10,21.45,21.45218801853463,-2.19e-03,Male,Male,,3,3,0,Humanities,Humanities,,Beijing,Beijing,,Rural,Rural,,2,2,0
+11,19.91,19.906164408129325,3.84e-03,Female,Female,,1,1,0,Business,Business,,Shandong,Shandong,,Urban,Urban,,2,2,0
+12,21.51,21.50958201097567,4.18e-04,Male,Male,,3,3,0,Social Sciences,Social Sciences,,Beijing,Beijing,,Urban,Urban,,3,3,0
+13,18.43,18.426981422684477,3.02e-03,Female,Female,,2,2,0,Natural Sciences,Natural Sciences,,Sichuan,Sichuan,,Urban,Urban,,3,3,0
+14,20.76,20.75527509368666,4.72e-03,Female,Female,,2,2,0,Natural Sciences,Natural Sciences,,Sichuan,Sichuan,,Rural,Rural,,1,1,0
+15,20.79,20.794828169208746,-4.83e-03,Female,Female,,2,2,0,Social Sciences,Social Sciences,,Beijing,Beijing,,Rural,Rural,,2,2,0
+16,20.8,20.796044262456896,3.96e-03,Female,Female,,4,4,0,Humanities,Humanities,,Guangdong,Guangdong,,Urban,Urban,,3,3,0
+17,20.97,20.966250068702383,3.75e-03,Female,Female,,4,4,0,Engineering,Engineering,,Sichuan,Sichuan,,Rural,Rural,,4,4,0
+18,21.67,21.66890749733696,1.09e-03,Male,Male,,1,1,0,Humanities,Humanities,,Sichuan,Sichuan,,Urban,Urban,,2,2,0
+19,19.44,19.439397498882432,6.03e-04,Male,Male,,3,3,0,Humanities,Humanities,,Guangdong,Guangdong,,Urban,Urban,,2,2,0
+20,18.45,18.44577031184307,4.23e-03,Male,Male,,2,2,0,Humanities,Humanities,,Sichuan,Sichuan,,Urban,Urban,,2,2,0
+21,19.98,19.983547794092463,-3.55e-03,Male,Male,,2,2,0,Business,Business,,Shandong,Shandong,,Urban,Urban,,2,2,0
+22,20.71,20.71329181268682,-3.29e-03,Female,Female,,1,1,0,Natural Sciences,Natural Sciences,,Beijing,Beijing,,Urban,Urban,,3,3,0
+23,21.2,21.195237991838997,4.76e-03,Female,Female,,1,1,0,Engineering,Engineering,,Shandong,Shandong,,Rural,Rural,,2,2,0
+24,21.45,21.449560113711648,4.40e-04,Male,Male,,4,4,0,Business,Business,,Sichuan,Sichuan,,Urban,Urban,,3,3,0
+25,21.48,21.482732696352716,-2.73e-03,Female,Female,,4,4,0,Engineering,Engineering,,Beijing,Beijing,,Urban,Urban,,3,3,0
+26,18.98,18.977181976608765,2.82e-03,Female,Female,,4,4,0,Humanities,Humanities,,Beijing,Beijing,,Urban,Urban,,1,1,0
+27,20.5,20.501426061451962,-1.43e-03,Male,Male,,3,3,0,Natural Sciences,Natural Sciences,,Beijing,Beijing,,Urban,Urban,,4,4,0
+28,21.97,21.969644383309156,3.56e-04,Male,Male,,2,2,0,Business,Business,,Sichuan,Sichuan,,Urban,Urban,,1,1,0
+29,20.17,20.16888554460144,1.11e-03,Female,Female,,2,2,0,Humanities,Humanities,,Sichuan,Sichuan,,Rural,Rural,,3,3,0
+30,21.65,21.65099906633197,-9.99e-04,Female,Female,,3,3,0,Natural Sciences,Natural Sciences,,Beijing,Beijing,,Rural,Rural,,1,1,0
+31,20.55,20.54694344033741,3.06e-03,Male,Male,,3,3,0,Social Sciences,Social Sciences,,Beijing,Beijing,,Urban,Urban,,4,4,0
+32,20.43,20.43115411199981,-1.15e-03,Female,Female,,2,2,0,Social Sciences,Social Sciences,,Shandong,Shandong,,Urban,Urban,,3,3,0
+33,18.55,18.54856838110994,1.43e-03,Female,Female,,4,4,0,Engineering,Engineering,,Beijing,Beijing,,Urban,Urban,,4,4,0
+34,20.84,20.844388909151,-4.39e-03,Male,Male,,2,2,0,Humanities,Humanities,,Sichuan,Sichuan,,Urban,Urban,,5,5,0
+35,18.79,18.792365644079702,-2.37e-03,Female,Female,,1,1,0,Humanities,Humanities,,Shandong,Shandong,,Urban,Urban,,2,2,0
+36,20.27,20.26605614267059,3.94e-03,Female,Female,,3,3,0,Business,Business,,Shandong,Shandong,,Urban,Urban,,2,2,0
+37,18.66,18.655608344754064,4.39e-03,Female,Female,,2,2,0,Humanities,Humanities,,Sichuan,Sichuan,,Urban,Urban,,2,2,0
+38,20.8,20.802633978021735,-2.63e-03,Female,Female,,2,2,0,Engineering,Engineering,,Sichuan,Sichuan,,Rural,Rural,,3,3,0
+39,21.59,21.585295100184048,4.70e-03,Female,Female,,1,1,0,Natural Sciences,Natural Sciences,,Beijing,Beijing,,Urban,Urban,,2,2,0
+40,21.06,21.058974849935886,1.03e-03,Male,Male,,3,3,0,Social Sciences,Social Sciences,,Beijing,Beijing,,Urban,Urban,,3,3,0
+41,18.59,18.58666990304662,3.33e-03,Male,Male,,2,2,0,Social Sciences,Social Sciences,,Guangdong,Guangdong,,Urban,Urban,,4,4,0
+42,21.22,21.21968797217198,3.12e-04,Female,Female,,2,2,0,Engineering,Engineering,,Shandong,Shandong,,Urban,Urban,,4,4,0
+43,21.63,21.63416653378092,-4.17e-03,Female,Female,,3,3,0,Natural Sciences,Natural Sciences,,Sichuan,Sichuan,,Rural,Rural,,3,3,0
+44,21.94,21.93500868757814,4.99e-03,Female,Female,,2,2,0,Engineering,Engineering,,Shandong,Shandong,,Urban,Urban,,2,2,0
+45,20.82,20.818388070685728,1.61e-03,Female,Female,,3,3,0,Engineering,Engineering,,Guangdong,Guangdong,,Urban,Urban,,1,1,0
+46,19.03,19.025923909558934,4.08e-03,Male,Male,,2,2,0,Engineering,Engineering,,Shandong,Shandong,,Rural,Rural,,1,1,0
+47,21.79,21.787046038864638,2.95e-03,Female,Female,,2,2,0,Natural Sciences,Natural Sciences,,Sichuan,Sichuan,,Urban,Urban,,4,4,0
+48,21.14,21.137119982663815,2.88e-03,Female,Female,,3,3,0,Social Sciences,Social Sciences,,Sichuan,Sichuan,,Rural,Rural,,3,3,0
+49,20.08,20.080777685814226,-7.78e-04,Female,Female,,3,3,0,Engineering,Engineering,,Guangdong,Guangdong,,Urban,Urban,,5,5,0
+50,19.8,19.796702525699715,3.30e-03,Male,Male,,2,2,0,Social Sciences,Social Sciences,,Sichuan,Sichuan,,Urban,Urban,,2,2,0
+51,20.9,20.89884206131952,1.16e-03,Female,Female,,2,2,0,Humanities,Humanities,,Guangdong,Guangdong,,Urban,Urban,,1,1,0
+52,20.02,20.01787450725236,2.13e-03,Female,Female,,3,3,0,Natural Sciences,Natural Sciences,,Guangdong,Guangdong,,Urban,Urban,,5,5,0
+53,21.81,21.814343067959634,-4.34e-03,Female,Female,,2,2,0,Engineering,Engineering,,Guangdong,Guangdong,,Urban,Urban,,2,2,0
+54,18.77,18.773755045718115,-3.76e-03,Female,Female,,2,2,0,Humanities,Humanities,,Beijing,Beijing,,Urban,Urban,,3,3,0
+55,20.38,20.378134733568444,1.87e-03,Male,Male,,2,2,0,Social Sciences,Social Sciences,,Guangdong,Guangdong,,Urban,Urban,,5,5,0
+56,20.46,20.461603223919656,-1.60e-03,Female,Female,,3,3,0,Engineering,Engineering,,Shandong,Shandong,,Urban,Urban,,1,1,0
+57,19.34,19.33879362033835,1.21e-03,Male,Male,,1,1,0,Social Sciences,Social Sciences,,Guangdong,Guangdong,,Rural,Rural,,5,5,0
+58,21.13,21.130787841815557,-7.88e-04,Female,Female,,3,3,0,Engineering,Engineering,,Guangdong,Guangdong,,Urban,Urban,,2,2,0
+59,18.48,18.477483719430573,2.52e-03,Female,Female,,2,2,0,Humanities,Humanities,,Sichuan,Sichuan,,Urban,Urban,,5,5,0
+60,20.58,20.582200069354926,-2.20e-03,Male,Male,,1,1,0,Business,Business,,Sichuan,Sichuan,,Rural,Rural,,4,4,0
+61,21.26,21.264010139455745,-4.01e-03,Female,Female,,2,2,0,Social Sciences,Social Sciences,,Shandong,Shandong,,Urban,Urban,,5,5,0
+62,21.37,21.374560825333685,-4.56e-03,Female,Female,,1,1,0,Business,Business,,Shandong,Shandong,,Urban,Urban,,3,3,0
+63,18.27,18.274014450713953,-4.01e-03,Female,Female,,1,1,0,Engineering,Engineering,,Sichuan,Sichuan,,Urban,Urban,,2,2,0
+64,19.08,19.084214534685728,-4.21e-03,Female,Female,,2,2,0,Natural Sciences,Natural Sciences,,Shandong,Shandong,,Rural,Rural,,4,4,0
+65,20.33,20.332934161055043,-2.93e-03,Male,Male,,3,3,0,Social Sciences,Social Sciences,,Guangdong,Guangdong,,Urban,Urban,,1,1,0
+66,20.99,20.992788457198305,-2.79e-03,Male,Male,,1,1,0,Business,Business,,Guangdong,Guangdong,,Rural,Rural,,4,4,0
+67,20.08,20.078931913007246,1.07e-03,Male,Male,,3,3,0,Social Sciences,Social Sciences,,Guangdong,Guangdong,,Rural,Rural,,2,2,0
+68,20.2,20.196148224086166,3.85e-03,Male,Male,,1,1,0,Engineering,Engineering,,Guangdong,Guangdong,,Rural,Rural,,5,5,0
+69,19.79,19.788480481306394,1.52e-03,Female,Female,,3,3,0,Business,Business,,Sichuan,Sichuan,,Urban,Urban,,5,5,0
+70,19.03,19.02939025645238,6.10e-04,Female,Female,,3,3,0,Social Sciences,Social Sciences,,Shandong,Shandong,,Rural,Rural,,1,1,0
+71,21.75,21.749504459002,4.96e-04,Male,Male,,2,2,0,Social Sciences,Social Sciences,,Sichuan,Sichuan,,Rural,Rural,,5,5,0
+72,21.76,21.760663256917987,-6.63e-04,Female,Female,,3,3,0,Humanities,Humanities,,Shandong,Shandong,,Urban,Urban,,3,3,0
+73,20.45,20.453879361778732,-3.88e-03,Female,Female,,2,2,0,Engineering,Engineering,,Shandong,Shandong,,Urban,Urban,,4,4,0
+74,18.53,18.525408253520876,4.59e-03,Female,Female,,3,3,0,Business,Business,,Beijing,Beijing,,Urban,Urban,,4,4,0
+75,20.05,20.051408661903505,-1.41e-03,Female,Female,,2,2,0,Engineering,Engineering,,Shandong,Shandong,,Urban,Urban,,3,3,0
+76,19.93,19.927945143019333,2.05e-03,Female,Female,,2,2,0,Business,Business,,Beijing,Beijing,,Rural,Rural,,3,3,0
+77,21.65,21.65414070693453,-4.14e-03,Female,Female,,2,2,0,Natural Sciences,Natural Sciences,,Shandong,Shandong,,Urban,Urban,,3,3,0
+78,21.67,21.668521404263775,1.48e-03,Male,Male,,4,4,0,Natural Sciences,Natural Sciences,,Sichuan,Sichuan,,Urban,Urban,,4,4,0
+79,19.94,19.937628986008765,2.37e-03,Male,Male,,1,1,0,Natural Sciences,Natural Sciences,,Beijing,Beijing,,Urban,Urban,,4,4,0
+80,19.84,19.842089016869064,-2.09e-03,Male,Male,,3,3,0,Natural Sciences,Natural Sciences,,Shandong,Shandong,,Rural,Rural,,1,1,0
+81,19.88,19.876986174615173,3.01e-03,Female,Female,,3,3,0,Humanities,Humanities,,Guangdong,Guangdong,,Urban,Urban,,3,3,0
+82,20.07,20.07343617521948,-3.44e-03,Female,Female,,4,4,0,Business,Business,,Guangdong,Guangdong,,Rural,Rural,,5,5,0
+83,20.51,20.514466775085427,-4.47e-03,Male,Male,,1,1,0,Natural Sciences,Natural Sciences,,Beijing,Beijing,,Rural,Rural,,1,1,0
+84,21.27,21.26902631946716,9.74e-04,Male,Male,,3,3,0,Natural Sciences,Natural Sciences,,Shandong,Shandong,,Urban,Urban,,1,1,0
+85,21.9,21.901698402735946,-1.70e-03,Male,Male,,4,4,0,Social Sciences,Social Sciences,,Guangdong,Guangdong,,Urban,Urban,,2,2,0
+86,19.52,19.52170053778181,-1.70e-03,Male,Male,,2,2,0,Humanities,Humanities,,Guangdong,Guangdong,,Urban,Urban,,1,1,0
+87,21.07,21.073361631940593,-3.36e-03,Male,Male,,2,2,0,Humanities,Humanities,,Shandong,Shandong,,Urban,Urban,,2,2,0
+88,18.76,18.762235559849376,-2.24e-03,Female,Female,,3,3,0,Natural Sciences,Natural Sciences,,Guangdong,Guangdong,,Urban,Urban,,3,3,0
+89,20.76,20.761661613259374,-1.66e-03,Male,Male,,2,2,0,Engineering,Engineering,,Shandong,Shandong,,Urban,Urban,,1,1,0
+90,20.88,20.884919485977022,-4.92e-03,Female,Female,,2,2,0,Business,Business,,Sichuan,Sichuan,,Rural,Rural,,4,4,0
+91,20.7,20.69733840503154,2.66e-03,Female,Female,,2,2,0,Natural Sciences,Natural Sciences,,Guangdong,Guangdong,,Urban,Urban,,3,3,0
+92,21.39,21.394273444518003,-4.27e-03,Male,Male,,4,4,0,Social Sciences,Social Sciences,,Beijing,Beijing,,Urban,Urban,,1,1,0
+93,19.87,19.873641496136326,-3.64e-03,Male,Male,,2,2,0,Humanities,Humanities,,Sichuan,Sichuan,,Urban,Urban,,4,4,0
+94,18.59,18.585991421222545,4.01e-03,Female,Female,,2,2,0,Natural Sciences,Natural Sciences,,Guangdong,Guangdong,,Urban,Urban,,3,3,0
+95,21.15,21.148913615309255,1.09e-03,Male,Male,,2,2,0,Engineering,Engineering,,Shandong,Shandong,,Rural,Rural,,1,1,0
+96,21.72,21.72013492320817,-1.35e-04,Male,Male,,3,3,0,Natural Sciences,Natural Sciences,,Sichuan,Sichuan,,Urban,Urban,,4,4,0
+97,19.89,19.89234691841509,-2.35e-03,Male,Male,,3,3,0,Business,Business,,Sichuan,Sichuan,,Urban,Urban,,2,2,0
+98,19.19,19.19021590811923,-2.16e-04,Female,Female,,3,3,0,Engineering,Engineering,,Beijing,Beijing,,Urban,Urban,,4,4,0
+99,20.52,20.517538559103805,2.46e-03,Female,Female,,2,2,0,Business,Business,,Guangdong,Guangdong,,Rural,Rural,,3,3,0
+100,18.94,18.937257496492894,2.74e-03,Female,Female,,3,3,0,Engineering,Engineering,,Beijing,Beijing,,Urban,Urban,,5,5,0
+101,19.96,19.95592283734571,4.08e-03,Female,Female,,4,4,0,Business,Business,,Shandong,Shandong,,Rural,Rural,,1,1,0
+102,19.34,19.34229015045106,-2.29e-03,Male,Male,,3,3,0,Business,Business,,Guangdong,Guangdong,,Urban,Urban,,3,3,0
+103,18.57,18.572738281927258,-2.74e-03,Male,Male,,4,4,0,Business,Business,,Guangdong,Guangdong,,Urban,Urban,,3,3,0
+104,18.13,18.125175239822592,4.82e-03,Male,Male,,3,3,0,Business,Business,,Sichuan,Sichuan,,Urban,Urban,,5,5,0
+105,21.94,21.940298926734293,-2.99e-04,Male,Male,,2,2,0,Engineering,Engineering,,Shandong,Shandong,,Rural,Rural,,4,4,0
+106,21.17,21.171709144871418,-1.71e-03,Female,Female,,3,3,0,Natural Sciences,Natural Sciences,,Sichuan,Sichuan,,Rural,Rural,,3,3,0
+107,20.16,20.156935131683866,3.06e-03,Male,Male,,3,3,0,Natural Sciences,Natural Sciences,,Shandong,Shandong,,Rural,Rural,,4,4,0
+108,20.59,20.591373575167385,-1.37e-03,Male,Male,,2,2,0,Engineering,Engineering,,Guangdong,Guangdong,,Urban,Urban,,1,1,0
+109,20.99,20.994968817724136,-4.97e-03,Female,Female,,2,2,0,Natural Sciences,Natural Sciences,,Shandong,Shandong,,Rural,Rural,,3,3,0
+110,18.82,18.81561463604162,4.39e-03,Female,Female,,3,3,0,Engineering,Engineering,,Guangdong,Guangdong,,Rural,Rural,,4,4,0
+111,21.47,21.472964643387623,-2.96e-03,Female,Female,,2,2,0,Social Sciences,Social Sciences,,Sichuan,Sichuan,,Urban,Urban,,3,3,0
+112,19.86,19.856130942976876,3.87e-03,Female,Female,,3,3,0,Business,Business,,Beijing,Beijing,,Urban,Urban,,4,4,0
+113,20.23,20.22900529124958,9.95e-04,Female,Female,,3,3,0,Natural Sciences,Natural Sciences,,Sichuan,Sichuan,,Urban,Urban,,2,2,0
+114,18.88,18.877065712173554,2.93e-03,Male,Male,,3,3,0,Engineering,Engineering,,Shandong,Shandong,,Urban,Urban,,3,3,0
+115,20.12,20.1150030231574,5.00e-03,Male,Male,,1,1,0,Engineering,Engineering,,Sichuan,Sichuan,,Rural,Rural,,5,5,0
+116,21.25,21.250351284434505,-3.51e-04,Male,Male,,3,3,0,Natural Sciences,Natural Sciences,,Beijing,Beijing,,Rural,Rural,,3,3,0
+117,19.62,19.619751856762228,2.48e-04,Male,Male,,2,2,0,Social Sciences,Social Sciences,,Guangdong,Guangdong,,Rural,Rural,,3,3,0
+118,18.23,18.232040526710705,-2.04e-03,Female,Female,,2,2,0,Business,Business,,Guangdong,Guangdong,,Urban,Urban,,1,1,0
+119,21.18,21.181542573200026,-1.54e-03,Female,Female,,3,3,0,Social Sciences,Social Sciences,,Sichuan,Sichuan,,Urban,Urban,,3,3,0
+120,21.75,21.746869932178978,3.13e-03,Male,Male,,3,3,0,Social Sciences,Social Sciences,,Sichuan,Sichuan,,Urban,Urban,,2,2,0
+121,20.29,20.286549053334106,3.45e-03,Female,Female,,3,3,0,Natural Sciences,Natural Sciences,,Sichuan,Sichuan,,Urban,Urban,,4,4,0
+122,21.92,21.920330046289898,-3.30e-04,Female,Female,,2,2,0,Humanities,Humanities,,Guangdong,Guangdong,,Urban,Urban,,5,5,0
+123,18.6,18.596552197845433,3.45e-03,Male,Male,,4,4,0,Engineering,Engineering,,Sichuan,Sichuan,,Rural,Rural,,4,4,0
+124,21.21,21.20612662874674,3.87e-03,Male,Male,,3,3,0,Business,Business,,Sichuan,Sichuan,,Rural,Rural,,4,4,0
+125,20.83,20.833322182835065,-3.32e-03,Male,Male,,2,2,0,Social Sciences,Social Sciences,,Beijing,Beijing,,Urban,Urban,,3,3,0
+126,21.77,21.77332789902524,-3.33e-03,Female,Female,,1,1,0,Humanities,Humanities,,Shandong,Shandong,,Rural,Rural,,5,5,0
+127,21.25,21.254731890142626,-4.73e-03,Female,Female,,3,3,0,Natural Sciences,Natural Sciences,,Shandong,Shandong,,Urban,Urban,,3,3,0
+128,18.85,18.846607415429208,3.39e-03,Female,Female,,2,2,0,Social Sciences,Social Sciences,,Shandong,Shandong,,Urban,Urban,,5,5,0
+129,19.51,19.506647757367436,3.35e-03,Female,Female,,3,3,0,Social Sciences,Social Sciences,,Guangdong,Guangdong,,Urban,Urban,,3,3,0
+130,18.12,18.11823072808086,1.77e-03,Male,Male,,1,1,0,Social Sciences,Social Sciences,,Beijing,Beijing,,Urban,Urban,,3,3,0
+131,18.84,18.837879018247857,2.12e-03,Male,Male,,3,3,0,Social Sciences,Social Sciences,,Guangdong,Guangdong,,Urban,Urban,,4,4,0
+132,20.84,20.836721326098214,3.28e-03,Female,Female,,2,2,0,Social Sciences,Social Sciences,,Shandong,Shandong,,Urban,Urban,,2,2,0
+133,18.73,18.728578387102225,1.42e-03,Female,Female,,3,3,0,Social Sciences,Social Sciences,,Guangdong,Guangdong,,Urban,Urban,,2,2,0
+134,21.25,21.247441357897966,2.56e-03,Female,Female,,3,3,0,Engineering,Engineering,,Guangdong,Guangdong,,Rural,Rural,,3,3,0
+135,21.87,21.870353807703246,-3.54e-04,Male,Male,,3,3,0,Humanities,Humanities,,Sichuan,Sichuan,,Urban,Urban,,5,5,0
+136,21.52,21.52264582317758,-2.65e-03,Male,Male,,3,3,0,Humanities,Humanities,,Sichuan,Sichuan,,Rural,Rural,,4,4,0
+137,21.75,21.75413090993147,-4.13e-03,Male,Male,,2,2,0,Social Sciences,Social Sciences,,Beijing,Beijing,,Urban,Urban,,1,1,0
+138,20.48,20.484872722448944,-4.87e-03,Female,Female,,3,3,0,Natural Sciences,Natural Sciences,,Beijing,Beijing,,Urban,Urban,,1,1,0
+139,20.45,20.452079083012876,-2.08e-03,Female,Female,,3,3,0,Humanities,Humanities,,Guangdong,Guangdong,,Urban,Urban,,4,4,0
+140,18.52,18.515419622539316,4.58e-03,Male,Male,,3,3,0,Natural Sciences,Natural Sciences,,Shandong,Shandong,,Urban,Urban,,3,3,0
+141,21.35,21.35081107312457,-8.11e-04,Male,Male,,3,3,0,Engineering,Engineering,,Shandong,Shandong,,Rural,Rural,,3,3,0
+142,20.06,20.055173087240437,4.83e-03,Male,Male,,2,2,0,Social Sciences,Social Sciences,,Beijing,Beijing,,Urban,Urban,,1,1,0
+143,21.99,21.993612336670207,-3.61e-03,Female,Female,,2,2,0,Natural Sciences,Natural Sciences,,Shandong,Shandong,,Rural,Rural,,3,3,0
+144,21.01,21.00586197816863,4.14e-03,Female,Female,,2,2,0,Business,Business,,Sichuan,Sichuan,,Rural,Rural,,5,5,0
+145,20.97,20.96576900263576,4.23e-03,Female,Female,,3,3,0,Natural Sciences,Natural Sciences,,Sichuan,Sichuan,,Rural,Rural,,3,3,0
+146,19.71,19.712471255803663,-2.47e-03,Male,Male,,1,1,0,Natural Sciences,Natural Sciences,,Guangdong,Guangdong,,Urban,Urban,,4,4,0
+147,20.34,20.33688045437342,3.12e-03,Female,Female,,3,3,0,Natural Sciences,Natural Sciences,,Guangdong,Guangdong,,Urban,Urban,,3,3,0
+148,21.48,21.479098594176115,9.01e-04,Female,Female,,2,2,0,Business,Business,,Sichuan,Sichuan,,Urban,Urban,,3,3,0
+149,21.34,21.33749282185302,2.51e-03,Male,Male,,1,1,0,Engineering,Engineering,,Guangdong,Guangdong,,Rural,Rural,,2,2,0
+150,20,20.003706262383666,-3.71e-03,Male,Male,,2,2,0,Natural Sciences,Natural Sciences,,Guangdong,Guangdong,,Urban,Urban,,5,5,0
+151,19.25,19.253827470852126,-3.83e-03,Female,Female,,1,1,0,Humanities,Humanities,,Beijing,Beijing,,Rural,Rural,,5,5,0
+152,19.35,19.34819910266617,1.80e-03,Female,Female,,3,3,0,Social Sciences,Social Sciences,,Shandong,Shandong,,Urban,Urban,,2,2,0
+153,18.55,18.553282132065362,-3.28e-03,Female,Female,,1,1,0,Social Sciences,Social Sciences,,Beijing,Beijing,,Urban,Urban,,4,4,0
+154,19.65,19.651510759214208,-1.51e-03,Female,Female,,2,2,0,Business,Business,,Guangdong,Guangdong,,Urban,Urban,,3,3,0
+155,21.95,21.949359406756873,6.41e-04,Female,Female,,3,3,0,Engineering,Engineering,,Shandong,Shandong,,Rural,Rural,,2,2,0
+156,19.87,19.86779262968696,2.21e-03,Male,Male,,2,2,0,Social Sciences,Social Sciences,,Beijing,Beijing,,Urban,Urban,,2,2,0
+157,19.5,19.50346530107741,-3.47e-03,Female,Female,,4,4,0,Natural Sciences,Natural Sciences,,Beijing,Beijing,,Urban,Urban,,3,3,0
+158,21.5,21.498457963799382,1.54e-03,Male,Male,,2,2,0,Engineering,Engineering,,Beijing,Beijing,,Urban,Urban,,2,2,0
+159,20.47,20.47190395421022,-1.90e-03,Male,Male,,2,2,0,Social Sciences,Social Sciences,,Sichuan,Sichuan,,Rural,Rural,,2,2,0
+160,20.1,20.102541759709517,-2.54e-03,Male,Male,,3,3,0,Humanities,Humanities,,Shandong,Shandong,,Urban,Urban,,2,2,0
+161,20.53,20.525302032102275,4.70e-03,Male,Male,,3,3,0,Humanities,Humanities,,Sichuan,Sichuan,,Urban,Urban,,3,3,0
+162,20.12,20.12133981476622,-1.34e-03,Male,Male,,3,3,0,Natural Sciences,Natural Sciences,,Beijing,Beijing,,Urban,Urban,,3,3,0
+163,20.97,20.968780284562445,1.22e-03,Male,Male,,3,3,0,Natural Sciences,Natural Sciences,,Guangdong,Guangdong,,Urban,Urban,,3,3,0
+164,19.84,19.837704190502173,2.30e-03,Male,Male,,1,1,0,Natural Sciences,Natural Sciences,,Guangdong,Guangdong,,Urban,Urban,,4,4,0
+165,21.39,21.385728136482587,4.27e-03,Male,Male,,3,3,0,Engineering,Engineering,,Guangdong,Guangdong,,Urban,Urban,,3,3,0
+166,20.01,20.005775934951185,4.22e-03,Female,Female,,3,3,0,Business,Business,,Beijing,Beijing,,Urban,Urban,,4,4,0
+167,18.15,18.14644506887645,3.55e-03,Female,Female,,3,3,0,Business,Business,,Shandong,Shandong,,Urban,Urban,,1,1,0
+168,19.61,19.612602593957828,-2.60e-03,Female,Female,,2,2,0,Social Sciences,Social Sciences,,Guangdong,Guangdong,,Rural,Rural,,4,4,0
+169,20.03,20.02844322358197,1.56e-03,Female,Female,,2,2,0,Social Sciences,Social Sciences,,Shandong,Shandong,,Rural,Rural,,4,4,0
+170,19.46,19.456874111659218,3.13e-03,Female,Female,,4,4,0,Business,Business,,Sichuan,Sichuan,,Urban,Urban,,1,1,0
+171,21.31,21.307432982438144,2.57e-03,Male,Male,,2,2,0,Engineering,Engineering,,Beijing,Beijing,,Rural,Rural,,4,4,0
+172,21.18,21.176862475621956,3.14e-03,Male,Male,,3,3,0,Humanities,Humanities,,Sichuan,Sichuan,,Urban,Urban,,5,5,0
+173,19.38,19.384098999258406,-4.10e-03,Female,Female,,1,1,0,Engineering,Engineering,,Shandong,Shandong,,Urban,Urban,,4,4,0
+174,20.49,20.491189813281377,-1.19e-03,Female,Female,,2,2,0,Engineering,Engineering,,Sichuan,Sichuan,,Rural,Rural,,2,2,0
+175,19.98,19.97727223701613,2.73e-03,Female,Female,,2,2,0,Business,Business,,Beijing,Beijing,,Urban,Urban,,3,3,0
+176,21.31,21.307335896564766,2.66e-03,Male,Male,,3,3,0,Engineering,Engineering,,Shandong,Shandong,,Urban,Urban,,3,3,0
+177,18.01,18.007450559196574,2.55e-03,Female,Female,,3,3,0,Humanities,Humanities,,Sichuan,Sichuan,,Urban,Urban,,3,3,0
+178,20.67,20.666518509278358,3.48e-03,Female,Female,,3,3,0,Natural Sciences,Natural Sciences,,Shandong,Shandong,,Urban,Urban,,4,4,0
+179,20.44,20.435028924625772,4.97e-03,Female,Female,,2,2,0,Social Sciences,Social Sciences,,Shandong,Shandong,,Urban,Urban,,4,4,0
+180,20.69,20.692270232366788,-2.27e-03,Female,Female,,2,2,0,Natural Sciences,Natural Sciences,,Guangdong,Guangdong,,Urban,Urban,,3,3,0
+181,20.66,20.659017013190468,9.83e-04,Female,Female,,3,3,0,Natural Sciences,Natural Sciences,,Shandong,Shandong,,Urban,Urban,,4,4,0
+182,19.9,19.896945441274255,3.05e-03,Male,Male,,3,3,0,Social Sciences,Social Sciences,,Beijing,Beijing,,Rural,Rural,,2,2,0
+183,20.27,20.267792197800908,2.21e-03,Female,Female,,2,2,0,Business,Business,,Beijing,Beijing,,Urban,Urban,,5,5,0
+184,18.08,18.083723827530818,-3.72e-03,Male,Male,,4,4,0,Engineering,Engineering,,Sichuan,Sichuan,,Urban,Urban,,3,3,0
+185,18.02,18.02043000978443,-4.30e-04,Female,Female,,3,3,0,Engineering,Engineering,,Sichuan,Sichuan,,Rural,Rural,,5,5,0
+186,20.01,20.00699677500356,3.00e-03,Female,Female,,1,1,0,Business,Business,,Shandong,Shandong,,Urban,Urban,,4,4,0
+187,18.12,18.115708019685442,4.29e-03,Male,Male,,1,1,0,Social Sciences,Social Sciences,,Sichuan,Sichuan,,Urban,Urban,,1,1,0
+188,19.92,19.923220008250134,-3.22e-03,Male,Male,,2,2,0,Humanities,Humanities,,Guangdong,Guangdong,,Rural,Rural,,4,4,0
+189,21.91,21.91155916249288,-1.56e-03,Male,Male,,3,3,0,Social Sciences,Social Sciences,,Guangdong,Guangdong,,Urban,Urban,,1,1,0
+190,20.78,20.78075983915908,-7.60e-04,Female,Female,,2,2,0,Engineering,Engineering,,Shandong,Shandong,,Urban,Urban,,4,4,0
+191,19.9,19.895052459288124,4.95e-03,Female,Female,,1,1,0,Social Sciences,Social Sciences,,Shandong,Shandong,,Urban,Urban,,5,5,0
+192,19.35,19.347868538295874,2.13e-03,Male,Male,,2,2,0,Humanities,Humanities,,Sichuan,Sichuan,,Urban,Urban,,2,2,0
+193,21.71,21.71347914475521,-3.48e-03,Male,Male,,2,2,0,Natural Sciences,Natural Sciences,,Beijing,Beijing,,Urban,Urban,,5,5,0
+194,20.82,20.81968155404078,3.18e-04,Female,Female,,2,2,0,Engineering,Engineering,,Sichuan,Sichuan,,Urban,Urban,,3,3,0
+195,19.28,19.281003504756764,-1.00e-03,Female,Female,,1,1,0,Business,Business,,Shandong,Shandong,,Rural,Rural,,3,3,0
+196,20.89,20.891458413692064,-1.46e-03,Male,Male,,1,1,0,Humanities,Humanities,,Shandong,Shandong,,Rural,Rural,,5,5,0
+197,20.98,20.981291604962063,-1.29e-03,Male,Male,,2,2,0,Natural Sciences,Natural Sciences,,Beijing,Beijing,,Rural,Rural,,3,3,0
+198,18.5,18.496920725105756,3.08e-03,Female,Female,,1,1,0,Business,Business,,Sichuan,Sichuan,,Rural,Rural,,3,3,0
+199,20.32,20.31866263234912,1.34e-03,Female,Female,,3,3,0,Natural Sciences,Natural Sciences,,Guangdong,Guangdong,,Urban,Urban,,1,1,0
+200,19.02,19.021617240711247,-1.62e-03,Male,Male,,2,2,0,Social Sciences,Social Sciences,,Sichuan,Sichuan,,Urban,Urban,,1,1,0
+201,21.31,21.30536875285898,4.63e-03,Male,Male,,3,3,0,Natural Sciences,Natural Sciences,,Guangdong,Guangdong,,Urban,Urban,,2,2,0
+202,21.47,21.466874432126314,3.13e-03,Female,Female,,4,4,0,Social Sciences,Social Sciences,,Shandong,Shandong,,Urban,Urban,,5,5,0
+203,20.65,20.651312394565572,-1.31e-03,Female,Female,,2,2,0,Business,Business,,Shandong,Shandong,,Urban,Urban,,3,3,0
+204,20.52,20.51657897939656,3.42e-03,Male,Male,,2,2,0,Humanities,Humanities,,Guangdong,Guangdong,,Urban,Urban,,2,2,0
+205,20.45,20.453168862927225,-3.17e-03,Female,Female,,3,3,0,Natural Sciences,Natural Sciences,,Guangdong,Guangdong,,Urban,Urban,,1,1,0
+206,20.53,20.528080295155853,1.92e-03,Female,Female,,2,2,0,Social Sciences,Social Sciences,,Beijing,Beijing,,Rural,Rural,,4,4,0
+207,21.32,21.316166321867883,3.83e-03,Male,Male,,2,2,0,Engineering,Engineering,,Beijing,Beijing,,Urban,Urban,,2,2,0
+208,20.55,20.54826647037011,1.73e-03,Male,Male,,3,3,0,Engineering,Engineering,,Guangdong,Guangdong,,Urban,Urban,,3,3,0
+209,20.02,20.018418167791292,1.58e-03,Female,Female,,3,3,0,Natural Sciences,Natural Sciences,,Guangdong,Guangdong,,Rural,Rural,,3,3,0
+210,20.95,20.949532721371426,4.67e-04,Female,Female,,1,1,0,Engineering,Engineering,,Beijing,Beijing,,Urban,Urban,,3,3,0
+211,21.22,21.220667851676627,-6.68e-04,Male,Male,,3,3,0,Engineering,Engineering,,Guangdong,Guangdong,,Rural,Rural,,3,3,0
+212,21.2,21.195177230106474,4.82e-03,Male,Male,,3,3,0,Natural Sciences,Natural Sciences,,Guangdong,Guangdong,,Urban,Urban,,5,5,0
+213,20.04,20.040788520127236,-7.89e-04,Female,Female,,2,2,0,Natural Sciences,Natural Sciences,,Shandong,Shandong,,Rural,Rural,,4,4,0
+214,20.67,20.67090810677709,-9.08e-04,Female,Female,,4,4,0,Humanities,Humanities,,Shandong,Shandong,,Rural,Rural,,3,3,0
+215,19.7,19.703963633840758,-3.96e-03,Female,Female,,1,1,0,Humanities,Humanities,,Beijing,Beijing,,Urban,Urban,,4,4,0
+216,21.66,21.659041073508465,9.59e-04,Female,Female,,2,2,0,Humanities,Humanities,,Sichuan,Sichuan,,Rural,Rural,,4,4,0
+217,21.11,21.107571105671923,2.43e-03,Female,Female,,1,1,0,Social Sciences,Social Sciences,,Beijing,Beijing,,Urban,Urban,,5,5,0
+218,19.64,19.636142691916376,3.86e-03,Female,Female,,3,3,0,Engineering,Engineering,,Guangdong,Guangdong,,Urban,Urban,,1,1,0
+219,20.66,20.664893795900774,-4.89e-03,Male,Male,,3,3,0,Social Sciences,Social Sciences,,Beijing,Beijing,,Rural,Rural,,1,1,0
+220,20.71,20.71436153161083,-4.36e-03,Male,Male,,2,2,0,Engineering,Engineering,,Guangdong,Guangdong,,Rural,Rural,,3,3,0
+221,21.31,21.314898964857775,-4.90e-03,Male,Male,,2,2,0,Natural Sciences,Natural Sciences,,Sichuan,Sichuan,,Urban,Urban,,4,4,0
+222,19.07,19.06874202764965,1.26e-03,Female,Female,,1,1,0,Humanities,Humanities,,Beijing,Beijing,,Rural,Rural,,1,1,0
+223,19.79,19.794169770845308,-4.17e-03,Male,Male,,4,4,0,Natural Sciences,Natural Sciences,,Guangdong,Guangdong,,Rural,Rural,,4,4,0
+224,20.04,20.04216591800989,-2.17e-03,Male,Male,,3,3,0,Social Sciences,Social Sciences,,Sichuan,Sichuan,,Rural,Rural,,4,4,0
+225,19.49,19.490177822072166,-1.78e-04,Male,Male,,1,1,0,Humanities,Humanities,,Sichuan,Sichuan,,Urban,Urban,,3,3,0
+226,21.5,21.502847020886882,-2.85e-03,Female,Female,,3,3,0,Natural Sciences,Natural Sciences,,Sichuan,Sichuan,,Rural,Rural,,4,4,0
+227,19.01,19.007692708163123,2.31e-03,Female,Female,,3,3,0,Engineering,Engineering,,Guangdong,Guangdong,,Rural,Rural,,3,3,0
+228,21.27,21.272487096439406,-2.49e-03,Male,Male,,3,3,0,Business,Business,,Beijing,Beijing,,Urban,Urban,,4,4,0
+229,19.22,19.219372923286056,6.27e-04,Male,Male,,4,4,0,Social Sciences,Social Sciences,,Beijing,Beijing,,Urban,Urban,,2,2,0
+230,21.52,21.522605292866093,-2.61e-03,Female,Female,,2,2,0,Humanities,Humanities,,Sichuan,Sichuan,,Urban,Urban,,2,2,0
+231,21.76,21.757842885106275,2.16e-03,Female,Female,,2,2,0,Humanities,Humanities,,Guangdong,Guangdong,,Urban,Urban,,2,2,0
+232,20.3,20.304678975347564,-4.68e-03,Female,Female,,3,3,0,Natural Sciences,Natural Sciences,,Sichuan,Sichuan,,Urban,Urban,,4,4,0
+233,20.29,20.29399549683832,-4.00e-03,Male,Male,,1,1,0,Humanities,Humanities,,Beijing,Beijing,,Urban,Urban,,5,5,0
+234,19.7,19.70149005309512,-1.49e-03,Male,Male,,2,2,0,Social Sciences,Social Sciences,,Beijing,Beijing,,Urban,Urban,,4,4,0
+235,20.58,20.57793998787896,2.06e-03,Female,Female,,2,2,0,Natural Sciences,Natural Sciences,,Sichuan,Sichuan,,Urban,Urban,,3,3,0
+236,20.23,20.231515625839734,-1.52e-03,Male,Male,,2,2,0,Natural Sciences,Natural Sciences,,Guangdong,Guangdong,,Rural,Rural,,3,3,0
+237,18.69,18.686949254969896,3.05e-03,Female,Female,,2,2,0,Natural Sciences,Natural Sciences,,Sichuan,Sichuan,,Urban,Urban,,3,3,0
+238,21.56,21.55919275156573,8.07e-04,Male,Male,,3,3,0,Social Sciences,Social Sciences,,Beijing,Beijing,,Urban,Urban,,5,5,0
+239,20.48,20.47559192485725,4.41e-03,Male,Male,,3,3,0,Engineering,Engineering,,Sichuan,Sichuan,,Urban,Urban,,4,4,0
+240,20.48,20.478671558615616,1.33e-03,Female,Female,,2,2,0,Humanities,Humanities,,Sichuan,Sichuan,,Rural,Rural,,1,1,0
+241,19.42,19.417071005670024,2.93e-03,Male,Male,,1,1,0,Humanities,Humanities,,Shandong,Shandong,,Urban,Urban,,2,2,0
+242,19.96,19.959705958771938,2.94e-04,Male,Male,,2,2,0,Engineering,Engineering,,Sichuan,Sichuan,,Rural,Rural,,3,3,0
+243,20.72,20.71698187684984,3.02e-03,Female,Female,,3,3,0,Natural Sciences,Natural Sciences,,Sichuan,Sichuan,,Rural,Rural,,3,3,0
+244,19.98,19.975966280576635,4.03e-03,Male,Male,,4,4,0,Engineering,Engineering,,Shandong,Shandong,,Urban,Urban,,4,4,0
+245,21.4,21.402474038549986,-2.47e-03,Male,Male,,3,3,0,Humanities,Humanities,,Beijing,Beijing,,Urban,Urban,,3,3,0
+246,21.99,21.989179366078385,8.21e-04,Female,Female,,4,4,0,Engineering,Engineering,,Sichuan,Sichuan,,Rural,Rural,,4,4,0
+247,19.33,19.330075909423286,-7.59e-05,Male,Male,,2,2,0,Social Sciences,Social Sciences,,Sichuan,Sichuan,,Urban,Urban,,4,4,0
+248,20.92,20.916307951963905,3.69e-03,Male,Male,,1,1,0,Social Sciences,Social Sciences,,Shandong,Shandong,,Urban,Urban,,3,3,0
+249,21.04,21.03652919495267,3.47e-03,Male,Male,,3,3,0,Business,Business,,Guangdong,Guangdong,,Urban,Urban,,5,5,0
+250,19.53,19.533556248791868,-3.56e-03,Female,Female,,3,3,0,Humanities,Humanities,,Sichuan,Sichuan,,Urban,Urban,,1,1,0
+251,19.93,19.93048244632474,-4.82e-04,Male,Male,,1,1,0,Humanities,Humanities,,Shandong,Shandong,,Rural,Rural,,2,2,0
+252,21.77,21.771621007910433,-1.62e-03,Female,Female,,3,3,0,Business,Business,,Shandong,Shandong,,Urban,Urban,,5,5,0
+253,19.98,19.984272689889814,-4.27e-03,Female,Female,,2,2,0,Humanities,Humanities,,Guangdong,Guangdong,,Rural,Rural,,2,2,0
+254,20.18,20.18273455529699,-2.73e-03,Female,Female,,3,3,0,Business,Business,,Guangdong,Guangdong,,Urban,Urban,,1,1,0
+255,21.88,21.884976544858134,-4.98e-03,Male,Male,,3,3,0,Engineering,Engineering,,Beijing,Beijing,,Urban,Urban,,3,3,0
+256,21.06,21.06220921262891,-2.21e-03,Male,Male,,2,2,0,Humanities,Humanities,,Guangdong,Guangdong,,Rural,Rural,,4,4,0
+257,19.68,19.684085285938067,-4.09e-03,Male,Male,,1,1,0,Social Sciences,Social Sciences,,Guangdong,Guangdong,,Urban,Urban,,3,3,0
+258,20.29,20.28942611067862,5.74e-04,Female,Female,,1,1,0,Natural Sciences,Natural Sciences,,Guangdong,Guangdong,,Rural,Rural,,3,3,0
+259,20.74,20.74390213716931,-3.90e-03,Male,Male,,3,3,0,Business,Business,,Beijing,Beijing,,Rural,Rural,,4,4,0
+260,21.06,21.060502710524357,-5.03e-04,Female,Female,,3,3,0,Engineering,Engineering,,Guangdong,Guangdong,,Urban,Urban,,3,3,0
+261,20.85,20.847324301885536,2.68e-03,Male,Male,,3,3,0,Humanities,Humanities,,Shandong,Shandong,,Rural,Rural,,5,5,0
+262,19.38,19.37792008730751,2.08e-03,Female,Female,,3,3,0,Engineering,Engineering,,Guangdong,Guangdong,,Urban,Urban,,3,3,0
+263,21.15,21.1503869037783,-3.87e-04,Male,Male,,3,3,0,Humanities,Humanities,,Guangdong,Guangdong,,Urban,Urban,,4,4,0
+264,19.79,19.79247376529071,-2.47e-03,Male,Male,,3,3,0,Natural Sciences,Natural Sciences,,Shandong,Shandong,,Urban,Urban,,2,2,0
+265,20.69,20.693934754442854,-3.93e-03,Female,Female,,2,2,0,Social Sciences,Social Sciences,,Shandong,Shandong,,Rural,Rural,,3,3,0
+266,21.96,21.96407745648073,-4.08e-03,Female,Female,,3,3,0,Business,Business,,Shandong,Shandong,,Rural,Rural,,5,5,0
+267,20.09,20.092803825583538,-2.80e-03,Female,Female,,4,4,0,Engineering,Engineering,,Beijing,Beijing,,Rural,Rural,,5,5,0
+268,20.83,20.83270473659646,-2.70e-03,Female,Female,,3,3,0,Humanities,Humanities,,Sichuan,Sichuan,,Urban,Urban,,2,2,0
+269,20.95,20.952807473839457,-2.81e-03,Male,Male,,1,1,0,Natural Sciences,Natural Sciences,,Beijing,Beijing,,Urban,Urban,,5,5,0
+270,19.93,19.934594451616523,-4.59e-03,Female,Female,,2,2,0,Natural Sciences,Natural Sciences,,Guangdong,Guangdong,,Urban,Urban,,3,3,0
+271,20.52,20.51717319833597,2.83e-03,Male,Male,,3,3,0,Social Sciences,Social Sciences,,Beijing,Beijing,,Urban,Urban,,3,3,0
+272,21,21.002772189278275,-2.77e-03,Female,Female,,2,2,0,Social Sciences,Social Sciences,,Guangdong,Guangdong,,Urban,Urban,,2,2,0
+273,20.98,20.982123675273574,-2.12e-03,Male,Male,,2,2,0,Engineering,Engineering,,Beijing,Beijing,,Rural,Rural,,1,1,0
+274,21.67,21.669353004896216,6.47e-04,Female,Female,,3,3,0,Social Sciences,Social Sciences,,Guangdong,Guangdong,,Urban,Urban,,2,2,0
+275,20.75,20.750855173987116,-8.55e-04,Male,Male,,3,3,0,Social Sciences,Social Sciences,,Guangdong,Guangdong,,Urban,Urban,,4,4,0
+276,19.55,19.55184317833007,-1.84e-03,Female,Female,,2,2,0,Social Sciences,Social Sciences,,Beijing,Beijing,,Urban,Urban,,3,3,0
+277,18.36,18.357370569367607,2.63e-03,Female,Female,,3,3,0,Humanities,Humanities,,Guangdong,Guangdong,,Urban,Urban,,4,4,0
+278,19.94,19.93625789750854,3.74e-03,Male,Male,,2,2,0,Engineering,Engineering,,Sichuan,Sichuan,,Rural,Rural,,4,4,0
+279,20.09,20.087822508649246,2.18e-03,Male,Male,,1,1,0,Natural Sciences,Natural Sciences,,Shandong,Shandong,,Rural,Rural,,4,4,0
+280,18.79,18.788108926697053,1.89e-03,Female,Female,,2,2,0,Social Sciences,Social Sciences,,Sichuan,Sichuan,,Urban,Urban,,2,2,0
+281,18.48,18.47699483923897,3.01e-03,Male,Male,,3,3,0,Humanities,Humanities,,Guangdong,Guangdong,,Urban,Urban,,5,5,0
+282,18.77,18.76890154690559,1.10e-03,Male,Male,,4,4,0,Social Sciences,Social Sciences,,Sichuan,Sichuan,,Rural,Rural,,3,3,0
+283,19.24,19.243666928540232,-3.67e-03,Male,Male,,2,2,0,Natural Sciences,Natural Sciences,,Shandong,Shandong,,Urban,Urban,,3,3,0
+284,18.37,18.373722123232525,-3.72e-03,Female,Female,,4,4,0,Social Sciences,Social Sciences,,Beijing,Beijing,,Rural,Rural,,5,5,0
+285,18.4,18.397350255278667,2.65e-03,Male,Male,,3,3,0,Humanities,Humanities,,Sichuan,Sichuan,,Rural,Rural,,1,1,0
+286,19.44,19.442925695177028,-2.93e-03,Female,Female,,3,3,0,Natural Sciences,Natural Sciences,,Shandong,Shandong,,Urban,Urban,,1,1,0
+287,20.6,20.602379747078494,-2.38e-03,Male,Male,,2,2,0,Humanities,Humanities,,Sichuan,Sichuan,,Urban,Urban,,2,2,0
+288,21.2,21.1962076849479,3.79e-03,Female,Female,,1,1,0,Business,Business,,Beijing,Beijing,,Urban,Urban,,5,5,0
+289,19.21,19.208895666754557,1.10e-03,Female,Female,,3,3,0,Natural Sciences,Natural Sciences,,Shandong,Shandong,,Urban,Urban,,1,1,0
+290,21.86,21.858047772385568,1.95e-03,Female,Female,,3,3,0,Humanities,Humanities,,Sichuan,Sichuan,,Urban,Urban,,2,2,0
+291,20.42,20.416737546360192,3.26e-03,Female,Female,,1,1,0,Social Sciences,Social Sciences,,Guangdong,Guangdong,,Rural,Rural,,3,3,0
+292,20.83,20.833933703575536,-3.93e-03,Female,Female,,3,3,0,Business,Business,,Sichuan,Sichuan,,Rural,Rural,,5,5,0
+293,19.79,19.79135679555204,-1.36e-03,Female,Female,,3,3,0,Business,Business,,Sichuan,Sichuan,,Urban,Urban,,3,3,0
+294,19.14,19.13679950079704,3.20e-03,Female,Female,,2,2,0,Humanities,Humanities,,Sichuan,Sichuan,,Rural,Rural,,3,3,0
+295,18.28,18.278358160858982,1.64e-03,Female,Female,,2,2,0,Natural Sciences,Natural Sciences,,Beijing,Beijing,,Urban,Urban,,4,4,0
+296,21.2,21.195048390461167,4.95e-03,Male,Male,,2,2,0,Natural Sciences,Natural Sciences,,Guangdong,Guangdong,,Urban,Urban,,4,4,0
+297,20.48,20.4785359533002,1.46e-03,Female,Female,,3,3,0,Business,Business,,Shandong,Shandong,,Urban,Urban,,3,3,0
+298,19.89,19.894016428311538,-4.02e-03,Male,Male,,2,2,0,Social Sciences,Social Sciences,,Guangdong,Guangdong,,Urban,Urban,,4,4,0
+299,18.55,18.548128532549082,1.87e-03,Female,Female,,2,2,0,Natural Sciences,Natural Sciences,,Beijing,Beijing,,Urban,Urban,,5,5,0
+300,19.28,19.28452734792669,-4.53e-03,Female,Female,,2,2,0,Humanities,Humanities,,Beijing,Beijing,,Rural,Rural,,3,3,0
+301,19.13,19.133335474773872,-3.34e-03,Male,Male,,2,2,0,Natural Sciences,Natural Sciences,,Guangdong,Guangdong,,Urban,Urban,,4,4,0
+302,20.84,20.83698500470248,3.01e-03,Male,Male,,2,2,0,Social Sciences,Social Sciences,,Sichuan,Sichuan,,Rural,Rural,,5,5,0
+303,18.13,18.125545666383893,4.45e-03,Female,Female,,2,2,0,Business,Business,,Sichuan,Sichuan,,Urban,Urban,,4,4,0
+304,19.78,19.78375562655919,-3.76e-03,Male,Male,,2,2,0,Engineering,Engineering,,Beijing,Beijing,,Rural,Rural,,3,3,0
+305,19.68,19.681873133136573,-1.87e-03,Male,Male,,1,1,0,Natural Sciences,Natural Sciences,,Guangdong,Guangdong,,Rural,Rural,,3,3,0
+306,21.35,21.345420715509555,4.58e-03,Male,Male,,4,4,0,Business,Business,,Beijing,Beijing,,Urban,Urban,,3,3,0
+307,20.15,20.150896918912522,-8.97e-04,Male,Male,,3,3,0,Social Sciences,Social Sciences,,Sichuan,Sichuan,,Rural,Rural,,3,3,0
+308,19.01,19.00641228025767,3.59e-03,Male,Male,,3,3,0,Engineering,Engineering,,Guangdong,Guangdong,,Urban,Urban,,5,5,0
+309,18.51,18.50774988094201,2.25e-03,Male,Male,,2,2,0,Business,Business,,Sichuan,Sichuan,,Urban,Urban,,3,3,0
+310,21.97,21.96588222838909,4.12e-03,Female,Female,,4,4,0,Natural Sciences,Natural Sciences,,Sichuan,Sichuan,,Urban,Urban,,3,3,0
+311,18.91,18.90845451609688,1.55e-03,Female,Female,,2,2,0,Engineering,Engineering,,Sichuan,Sichuan,,Urban,Urban,,2,2,0
+312,21.21,21.212677115497183,-2.68e-03,Female,Female,,1,1,0,Social Sciences,Social Sciences,,Beijing,Beijing,,Rural,Rural,,1,1,0
+313,20.31,20.309944914857393,5.51e-05,Female,Female,,3,3,0,Social Sciences,Social Sciences,,Guangdong,Guangdong,,Urban,Urban,,4,4,0
+314,20.28,20.283299834702472,-3.30e-03,Female,Female,,2,2,0,Natural Sciences,Natural Sciences,,Sichuan,Sichuan,,Urban,Urban,,2,2,0
+315,21.44,21.443599200307656,-3.60e-03,Female,Female,,4,4,0,Natural Sciences,Natural Sciences,,Beijing,Beijing,,Urban,Urban,,3,3,0
+316,21.57,21.57000682053358,-6.82e-06,Male,Male,,4,4,0,Natural Sciences,Natural Sciences,,Guangdong,Guangdong,,Urban,Urban,,3,3,0
+317,20.67,20.66533691221566,4.66e-03,Male,Male,,3,3,0,Social Sciences,Social Sciences,,Guangdong,Guangdong,,Rural,Rural,,3,3,0
+318,19.19,19.187931353025157,2.07e-03,Male,Male,,3,3,0,Natural Sciences,Natural Sciences,,Shandong,Shandong,,Urban,Urban,,1,1,0
+319,20.32,20.32284464348884,-2.84e-03,Female,Female,,1,1,0,Humanities,Humanities,,Beijing,Beijing,,Rural,Rural,,4,4,0
+320,20.1,20.09673947347557,3.26e-03,Male,Male,,2,2,0,Social Sciences,Social Sciences,,Sichuan,Sichuan,,Urban,Urban,,3,3,0
+321,20.46,20.45743538191718,2.56e-03,Female,Female,,2,2,0,Humanities,Humanities,,Sichuan,Sichuan,,Urban,Urban,,2,2,0
+322,20.55,20.54862644488447,1.37e-03,Male,Male,,3,3,0,Natural Sciences,Natural Sciences,,Beijing,Beijing,,Urban,Urban,,1,1,0
+323,20.23,20.231928504930657,-1.93e-03,Male,Male,,3,3,0,Natural Sciences,Natural Sciences,,Sichuan,Sichuan,,Urban,Urban,,1,1,0
+324,21.24,21.244395457445968,-4.40e-03,Female,Female,,1,1,0,Social Sciences,Social Sciences,,Sichuan,Sichuan,,Urban,Urban,,5,5,0
+325,18.42,18.419567585672155,4.32e-04,Female,Female,,1,1,0,Engineering,Engineering,,Guangdong,Guangdong,,Urban,Urban,,1,1,0
+326,19.7,19.695373099244733,4.63e-03,Female,Female,,2,2,0,Engineering,Engineering,,Guangdong,Guangdong,,Urban,Urban,,3,3,0
